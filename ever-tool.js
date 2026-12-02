@@ -299,7 +299,7 @@ var PR_IDS=['pr_rdate','pr_rto','pr_revent','pr_rqty','pr_budget','pr_person','p
 var PP_ITEMS=[];
 var PP_FIELDS=[
  ['title','상품명','t','full'],['model','모델명','t'],['code','상품코드','t'],['price','판매가 (VAT 별도)','t'],
- ['maker','제조사/브랜드','t'],['origin','원산지','t'],['color','색상','t'],['minqty','최소주문수량','t'],
+ ['origin','원산지','t'],['color','색상','t'],['minqty','최소주문수량','t'],
  ['category','카테고리','t','full'],['img','이미지 주소','t','full'],['url','제품 페이지 주소','t','full'],
  ['specs','주요 사양 (한 줄에 하나: 항목: 내용)','a','full'],['features','제품 특징 (한 줄에 하나)','a','full tall'],
  ['tiers','수량별 단가 (한 줄에 하나: 수량 단가, VAT 별도)','a','full'],['memo','가격 안내 참고 문구 (선택)','a','full'],
@@ -855,7 +855,7 @@ function ppSheetData(it,sh){
  d.rep=rep;
  d.info=[
   ['모델명',ppVal(model)],['상품코드',ppVal(code)],['판매가\n(VAT 별도)',ppVal(it.price),'red'],
-  ['제조사/브랜드',ppVal(it.maker)],['원산지',ppVal(it.origin)],['색상',ppVal(it.color)],
+  ['원산지',ppVal(it.origin)],['색상',ppVal(it.color)],
   ['최소주문수량',ppVal(it.minqty)],['제품 페이지','바로가기','link']
  ];
  d.url=ppClean(it.url)||'';
